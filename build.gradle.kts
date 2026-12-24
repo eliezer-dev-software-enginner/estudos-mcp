@@ -22,7 +22,7 @@ java {
 }
 
 application {
-    mainClass.set("dev.eliezer.Main")
+    mainClass.set("dev.eliezer.Main2")
 }
 
 dependencies {

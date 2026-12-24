@@ -36,7 +36,8 @@ public class Main2 {
 
     var server = McpServer.sync(stdioTransportProvider)
         .capabilities(ServerCapabilities.builder().tools(true).build())
-        .tools(syncToolSpecificationOla);
+        .tools(syncToolSpecificationOla)
+        .build();
 
   }
 }
